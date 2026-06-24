@@ -1,0 +1,25 @@
+Input: 5839425 bytes, 100000 lines
+Tokens: 2100001
+Idents: 340000, Numbers: 300000, Strings: 20000
+memtrace_object_cdf (sampled major allocations):
+  max_bytes=8 percent=24.308611
+  max_bytes=16 percent=99.491665
+  max_bytes=32 percent=99.988717
+  max_bytes=64 percent=99.997625
+  max_bytes=128 percent=99.997625
+  max_bytes=256 percent=99.997625
+  max_bytes=512 percent=99.997625
+  max_bytes=1024 percent=99.997625
+  max_bytes=2048 percent=99.997625
+  max_bytes=4096 percent=99.998218
+  max_bytes=8192 percent=99.998218
+  max_bytes=16384 percent=99.998812
+  max_bytes=32768 percent=99.998812
+  max_bytes=65536 percent=99.998812
+  max_bytes=131072 percent=99.998812
+  max_bytes=262144 percent=99.998812
+  max_bytes=524288 percent=99.998812
+  max_bytes=1048576 percent=99.998812
+  max_bytes=2097152 percent=99.998812
+  max_bytes=4194304 percent=99.998812
+  max_bytes=8388608 percent=100.000000

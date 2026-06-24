@@ -1,0 +1,4 @@
+# started on Wed Jun 24 04:40:11 2026
+
+54566273685,,L1-dcache-loads:u,17516296660,100.00,,
+2301092451,,L1-dcache-load-misses:u,17516296660,100.00,4.22,of all L1-dcache hits

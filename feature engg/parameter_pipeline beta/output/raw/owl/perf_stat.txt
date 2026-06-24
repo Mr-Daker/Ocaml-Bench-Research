@@ -1,0 +1,24 @@
+# started on Wed Jun 24 04:44:26 2026
+
+571718.40,msec,task-clock:u,571718400948,100.00,15.954,CPUs utilized
+0,,cpu-migrations:u,571718400948,100.00,0.000,K/sec
+0,,context-switches:u,571718400948,100.00,0.000,K/sec
+89105,,page-faults:u,571718400948,100.00,0.156,K/sec
+78283048376,,cycles:u,571718400948,100.00,0.137,GHz
+44511621584,,instructions:u,571718400948,100.00,0.57,insn per cycle
+8409913124,,branches:u,571718400948,100.00,14.710,M/sec
+991479180,,branch-misses:u,571718400948,100.00,11.79,of all branches
+1749191420,,cache-references:u,571718400948,100.00,3.060,M/sec
+404117499,,cache-misses:u,571718400948,100.00,23.103,of all cache refs
+# started on Wed Jun 24 04:45:02 2026
+
+16768119870,,L1-dcache-loads:u,596192551755,100.00,,
+751576257,,L1-dcache-load-misses:u,596192551755,100.00,4.48,of all L1-dcache hits
+# started on Wed Jun 24 04:45:39 2026
+
+131240250,,dTLB-loads:u,739228509598,100.00,,
+19935003,,dTLB-load-misses:u,739228509598,100.00,15.19,of all dTLB cache hits
+# started on Wed Jun 24 04:46:25 2026
+
+<not supported>,,LLC-loads:u,0,100.00,,
+<not supported>,,LLC-load-misses:u,0,100.00,,

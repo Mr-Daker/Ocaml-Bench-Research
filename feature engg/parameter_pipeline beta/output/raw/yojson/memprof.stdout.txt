@@ -1,0 +1,21 @@
+Input: 687491 bytes, 1000 iterations
+Done
+memtrace_object_cdf (sampled major allocations):
+  max_bytes=8 percent=2.347849
+  max_bytes=16 percent=47.545605
+  max_bytes=32 percent=55.265220
+  max_bytes=64 percent=62.349377
+  max_bytes=128 percent=80.962551
+  max_bytes=256 percent=95.127522
+  max_bytes=512 percent=95.261780
+  max_bytes=1024 percent=95.261780
+  max_bytes=2048 percent=95.261780
+  max_bytes=4096 percent=95.701344
+  max_bytes=8192 percent=96.177221
+  max_bytes=16384 percent=96.655009
+  max_bytes=32768 percent=97.132796
+  max_bytes=65536 percent=97.610584
+  max_bytes=131072 percent=98.088372
+  max_bytes=262144 percent=99.043947
+  max_bytes=524288 percent=99.521735
+  max_bytes=1048576 percent=100.000000

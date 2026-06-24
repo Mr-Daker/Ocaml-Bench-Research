@@ -1,0 +1,19 @@
+{
+  "macro_bench_root": "/mnt/d/Docs/Project/macro-benches",
+  "build_dir": "/mnt/d/Docs/Project/macro-benches/_build-cdf_pipeline/default",
+  "sample_rate": "0.01",
+  "benchmarks_attempted": [
+    "decompress",
+    "eio",
+    "irmin",
+    "liq-video-frames",
+    "liquidsoap-lang",
+    "owl",
+    "sedlex",
+    "yojson",
+    "zarith"
+  ],
+  "master_csv": "/mnt/d/Docs/Project/ocaml/parameter_pipeline/output/master_metrics.csv",
+  "json_dir": "/mnt/d/Docs/Project/ocaml/parameter_pipeline/output/json",
+  "availability_report": "/mnt/d/Docs/Project/ocaml/parameter_pipeline/output/availability_report.json"
+}

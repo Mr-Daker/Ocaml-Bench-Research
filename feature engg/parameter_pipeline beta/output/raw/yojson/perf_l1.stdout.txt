@@ -1,0 +1,2 @@
+Input: 687491 bytes, 1000 iterations
+Done

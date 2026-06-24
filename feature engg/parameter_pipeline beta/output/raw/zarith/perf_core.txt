@@ -1,0 +1,12 @@
+# started on Wed Jun 24 04:47:38 2026
+
+7415.16,msec,task-clock:u,7415156254,100.00,0.996,CPUs utilized
+0,,cpu-migrations:u,7415156254,100.00,0.000,K/sec
+0,,context-switches:u,7415156254,100.00,0.000,K/sec
+1440766,,page-faults:u,7415156254,100.00,0.194,M/sec
+14133794373,,cycles:u,7415156254,100.00,1.906,GHz
+33288745607,,instructions:u,7415156254,100.00,2.36,insn per cycle
+2940619426,,branches:u,7415156254,100.00,396.569,M/sec
+14811949,,branch-misses:u,7415156254,100.00,0.50,of all branches
+2976423662,,cache-references:u,7415156254,100.00,401.397,M/sec
+200105860,,cache-misses:u,7415156254,100.00,6.723,of all cache refs

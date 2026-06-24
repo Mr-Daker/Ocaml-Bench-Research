@@ -1,0 +1,4 @@
+# started on Wed Jun 24 04:37:52 2026
+
+65575847,,dTLB-loads:u,3195885714,100.00,,
+729816,,dTLB-load-misses:u,3195885714,100.00,1.11,of all dTLB cache hits

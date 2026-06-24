@@ -1,0 +1,16 @@
+Write phase: 3000 keys in 3.075s
+Read phase: 3000/3000 found in 0.018s
+Mixed phase (80% read): 16000 reads, 4000 writes in 9.057s
+Total: 12.149s
+memtrace_object_cdf (sampled major allocations):
+  max_bytes=8 percent=23.750804
+  max_bytes=16 percent=94.459760
+  max_bytes=32 percent=95.016651
+  max_bytes=64 percent=98.888588
+  max_bytes=128 percent=99.627911
+  max_bytes=256 percent=99.998194
+  max_bytes=512 percent=99.999661
+  max_bytes=1024 percent=99.999887
+  max_bytes=2048 percent=99.999887
+  max_bytes=4096 percent=99.999887
+  max_bytes=8192 percent=100.000000

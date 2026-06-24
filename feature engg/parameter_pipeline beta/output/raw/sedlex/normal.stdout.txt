@@ -1,0 +1,3 @@
+Input: 5839425 bytes, 100000 lines
+Tokens: 2100001
+Idents: 340000, Numbers: 300000, Strings: 20000

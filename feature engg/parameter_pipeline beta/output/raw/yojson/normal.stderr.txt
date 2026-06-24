@@ -1,0 +1,28 @@
+allocated_words: 266196893
+minor_words: 93585889
+promoted_words: 20727136
+major_words: 193338140
+minor_collections: 3548
+major_collections: 1774
+forced_major_collections: 0
+heap_words: 401853
+top_heap_words: 438633
+major_object_cdf (all cycles):
+  max_bytes=8 percent=5.440081
+  max_bytes=16 percent=76.890081
+  max_bytes=32 percent=84.823171
+  max_bytes=64 percent=89.266684
+  max_bytes=128 percent=96.071535
+  max_bytes=256 percent=99.755681
+  max_bytes=512 percent=99.777441
+  max_bytes=1024 percent=99.777485
+  max_bytes=2048 percent=99.777485
+  max_bytes=4096 percent=99.799734
+  max_bytes=8192 percent=99.821984
+  max_bytes=16384 percent=99.844233
+  max_bytes=32768 percent=99.866482
+  max_bytes=65536 percent=99.888731
+  max_bytes=131072 percent=99.910981
+  max_bytes=262144 percent=99.955479
+  max_bytes=524288 percent=99.977728
+  max_bytes=1048576 percent=100.000000

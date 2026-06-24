@@ -1,0 +1,18 @@
+Processed 60000000 items in 6.625s (4 producers, 4 consumers)
+memtrace_object_cdf (sampled major allocations):
+  max_bytes=8 percent=0.151509
+  max_bytes=16 percent=18.331956
+  max_bytes=32 percent=42.300038
+  max_bytes=64 percent=42.513457
+  max_bytes=128 percent=99.999662
+  max_bytes=256 percent=99.999662
+  max_bytes=512 percent=99.999887
+  max_bytes=1024 percent=99.999887
+  max_bytes=2048 percent=99.999887
+  max_bytes=4096 percent=99.999887
+  max_bytes=8192 percent=99.999887
+  max_bytes=16384 percent=99.999887
+  max_bytes=32768 percent=99.999887
+  max_bytes=65536 percent=99.999887
+  max_bytes=131072 percent=99.999887
+  max_bytes=262144 percent=100.000000

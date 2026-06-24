@@ -1,0 +1,4 @@
+Write phase: 3000 keys in 1.972s
+Read phase: 3000/3000 found in 0.010s
+Mixed phase (80% read): 16000 reads, 4000 writes in 6.049s
+Total: 8.031s

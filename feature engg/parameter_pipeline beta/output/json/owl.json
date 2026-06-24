@@ -1,0 +1,378 @@
+{
+  "values": {
+    "benchmark": "owl",
+    "run_status": "ok",
+    "sample_rate": "0.01",
+    "wall_time_seconds": 33.66,
+    "user_time_seconds": 74.75,
+    "system_time_seconds": 461.61,
+    "cpu_time_seconds": 536.36,
+    "cpu_utilization_percent": 1593.0,
+    "max_rss_kbytes": 28716,
+    "average_memory_kbytes": 0,
+    "major_page_faults": 244,
+    "minor_page_faults": 90478,
+    "page_faults_total": 90722,
+    "voluntary_context_switches": 350,
+    "involuntary_context_switches": 5123,
+    "context_switches_total": 5473,
+    "cpu_migrations": 0,
+    "task_clock": 571718.4,
+    "cycles": 78283048376,
+    "instructions": 44511621584,
+    "branches": 8409913124,
+    "branch_misses": 991479180,
+    "cache_references": 1749191420,
+    "cache_misses": 404117499,
+    "L1_dcache_loads": 16768119870,
+    "L1_dcache_load_misses": 751576257,
+    "LLC_loads": "",
+    "LLC_load_misses": "",
+    "dTLB_loads": 131240250,
+    "dTLB_load_misses": 19935003,
+    "ipc": 0.568598470644717,
+    "cpi": 1.7587103230617724,
+    "branch_miss_rate": 0.1178941048951554,
+    "cache_miss_rate": 0.23103103204107872,
+    "L1_miss_rate": 0.04482173689279572,
+    "LLC_miss_rate": "",
+    "dTLB_miss_rate": 0.15189702092155416,
+    "faults_per_second": 2695.2465834818777,
+    "cycles_per_second": 2325699595.246584,
+    "instructions_per_second": 1322389233.0362449,
+    "allocation_cdf": "{\"8\": 0.292324, \"16\": 0.292324, \"32\": 0.292324, \"64\": 8.325815, \"128\": 8.325815, \"256\": 8.325815, \"512\": 8.325815, \"1024\": 10.314338, \"2048\": 10.314338, \"4096\": 10.314338, \"8192\": 10.314338, \"16384\": 10.314338, \"32768\": 10.314338, \"65536\": 10.314338, \"131072\": 100.0}",
+    "allocation_pdf_or_histogram": "{\"8\": 0.292324, \"16\": 0.0, \"32\": 0.0, \"64\": 8.033491, \"128\": 0.0, \"256\": 0.0, \"512\": 0.0, \"1024\": 1.988522999999999, \"2048\": 0.0, \"4096\": 0.0, \"8192\": 0.0, \"16384\": 0.0, \"32768\": 0.0, \"65536\": 0.0, \"131072\": 89.68566200000001}",
+    "mean_allocation_size": 117578.31819232002,
+    "median_allocation_size": 131072,
+    "p90_allocation_size": 131072,
+    "p95_allocation_size": 131072,
+    "p99_allocation_size": 131072,
+    "fraction_le_16B": 0.292324,
+    "fraction_le_32B": 0.292324,
+    "fraction_le_64B": 8.325815,
+    "fraction_gt_4KB": 89.68566200000001,
+    "fraction_gt_64KB": 89.68566200000001,
+    "memtrace_profile_scope": "sampled major allocations only",
+    "perf_status": "ok",
+    "perf_reason": "partial perf data collected; some events were unavailable",
+    "memtrace_reason": "benchmark-specific memprof wrappers emit only a sampled major-allocation CDF at exit; they do not expose raw event, callsite, lifetime, or per-domain streams"
+  },
+  "availability": {
+    "wall_time_seconds": {
+      "status": "ok",
+      "reason": ""
+    },
+    "user_time_seconds": {
+      "status": "ok",
+      "reason": ""
+    },
+    "system_time_seconds": {
+      "status": "ok",
+      "reason": ""
+    },
+    "cpu_time_seconds": {
+      "status": "ok",
+      "reason": ""
+    },
+    "cpu_utilization_percent": {
+      "status": "ok",
+      "reason": ""
+    },
+    "max_rss_kbytes": {
+      "status": "ok",
+      "reason": ""
+    },
+    "average_memory_kbytes": {
+      "status": "ok",
+      "reason": ""
+    },
+    "major_page_faults": {
+      "status": "ok",
+      "reason": ""
+    },
+    "minor_page_faults": {
+      "status": "ok",
+      "reason": ""
+    },
+    "page_faults_total": {
+      "status": "ok",
+      "reason": ""
+    },
+    "voluntary_context_switches": {
+      "status": "ok",
+      "reason": ""
+    },
+    "involuntary_context_switches": {
+      "status": "ok",
+      "reason": ""
+    },
+    "context_switches_total": {
+      "status": "ok",
+      "reason": ""
+    },
+    "cpu_migrations": {
+      "status": "ok",
+      "reason": ""
+    },
+    "task_clock": {
+      "status": "ok",
+      "reason": ""
+    },
+    "cycles": {
+      "status": "ok",
+      "reason": ""
+    },
+    "instructions": {
+      "status": "ok",
+      "reason": ""
+    },
+    "branches": {
+      "status": "ok",
+      "reason": ""
+    },
+    "branch_misses": {
+      "status": "ok",
+      "reason": ""
+    },
+    "cache_references": {
+      "status": "ok",
+      "reason": ""
+    },
+    "cache_misses": {
+      "status": "ok",
+      "reason": ""
+    },
+    "L1_dcache_loads": {
+      "status": "ok",
+      "reason": ""
+    },
+    "L1_dcache_load_misses": {
+      "status": "ok",
+      "reason": ""
+    },
+    "LLC_loads": {
+      "status": "unavailable",
+      "reason": "perf reports this event is not supported on this machine"
+    },
+    "LLC_load_misses": {
+      "status": "unavailable",
+      "reason": "perf reports this event is not supported on this machine"
+    },
+    "dTLB_loads": {
+      "status": "ok",
+      "reason": ""
+    },
+    "dTLB_load_misses": {
+      "status": "ok",
+      "reason": ""
+    },
+    "ipc": {
+      "status": "ok",
+      "reason": ""
+    },
+    "cpi": {
+      "status": "ok",
+      "reason": ""
+    },
+    "branch_miss_rate": {
+      "status": "ok",
+      "reason": ""
+    },
+    "cache_miss_rate": {
+      "status": "ok",
+      "reason": ""
+    },
+    "L1_miss_rate": {
+      "status": "ok",
+      "reason": ""
+    },
+    "LLC_miss_rate": {
+      "status": "unavailable",
+      "reason": "partial perf data collected; some events were unavailable"
+    },
+    "dTLB_miss_rate": {
+      "status": "ok",
+      "reason": ""
+    },
+    "faults_per_second": {
+      "status": "ok",
+      "reason": ""
+    },
+    "cycles_per_second": {
+      "status": "ok",
+      "reason": ""
+    },
+    "instructions_per_second": {
+      "status": "ok",
+      "reason": ""
+    },
+    "allocation_cdf": {
+      "status": "ok",
+      "reason": ""
+    },
+    "allocation_pdf_or_histogram": {
+      "status": "ok",
+      "reason": ""
+    },
+    "mean_allocation_size": {
+      "status": "ok",
+      "reason": ""
+    },
+    "median_allocation_size": {
+      "status": "ok",
+      "reason": ""
+    },
+    "p90_allocation_size": {
+      "status": "ok",
+      "reason": ""
+    },
+    "p95_allocation_size": {
+      "status": "ok",
+      "reason": ""
+    },
+    "p99_allocation_size": {
+      "status": "ok",
+      "reason": ""
+    },
+    "fraction_le_16B": {
+      "status": "ok",
+      "reason": ""
+    },
+    "fraction_le_32B": {
+      "status": "ok",
+      "reason": ""
+    },
+    "fraction_le_64B": {
+      "status": "ok",
+      "reason": ""
+    },
+    "fraction_gt_4KB": {
+      "status": "ok",
+      "reason": ""
+    },
+    "fraction_gt_64KB": {
+      "status": "ok",
+      "reason": ""
+    },
+    "allocation_size_per_event": {
+      "status": "unavailable",
+      "reason": "current benchmark wrappers print only cumulative bucket percentages, not per-allocation events"
+    },
+    "allocation_timestamp": {
+      "status": "unavailable",
+      "reason": "current benchmark wrappers do not print event timestamps"
+    },
+    "allocation_source_minor_or_major": {
+      "status": "unavailable",
+      "reason": "current benchmark wrappers print only one merged sampled major-allocation CDF"
+    },
+    "promotion_events": {
+      "status": "unavailable",
+      "reason": "promotions are merged into the sampled bucket counts and not emitted separately"
+    },
+    "collection_events": {
+      "status": "unavailable",
+      "reason": "no GC collection event stream is printed by the benchmark wrappers"
+    },
+    "object_identity": {
+      "status": "unavailable",
+      "reason": "object ids are not emitted by the current wrappers"
+    },
+    "thread_or_domain_identity": {
+      "status": "unavailable",
+      "reason": "domain ids are not emitted by the current wrappers"
+    },
+    "backtrace_or_callsite": {
+      "status": "unavailable",
+      "reason": "wrappers start Memprof with callstack_size:0, so callsites are discarded at collection time"
+    },
+    "total_allocated_objects": {
+      "status": "unavailable",
+      "reason": "only normalized cumulative percentages are printed; sampled object count is not emitted"
+    },
+    "allocation_rate_objects_per_second": {
+      "status": "unavailable",
+      "reason": "sampled object count is not emitted"
+    },
+    "allocation_volume_over_time": {
+      "status": "unavailable",
+      "reason": "no temporal event stream is emitted"
+    },
+    "minor_vs_major_allocation_ratio": {
+      "status": "unavailable",
+      "reason": "alloc_minor is not recorded into the printed output"
+    },
+    "promotion_rate": {
+      "status": "unavailable",
+      "reason": "promote callbacks are merged into bucket totals and not counted separately"
+    },
+    "live_objects_over_time": {
+      "status": "unavailable",
+      "reason": "requires object lifetimes or collection timestamps, which are not emitted"
+    },
+    "live_bytes_over_time": {
+      "status": "unavailable",
+      "reason": "requires object lifetimes or collection timestamps, which are not emitted"
+    },
+    "peak_live_objects": {
+      "status": "unavailable",
+      "reason": "requires live-set reconstruction, which is impossible from the printed CDF summary alone"
+    },
+    "peak_live_bytes": {
+      "status": "unavailable",
+      "reason": "requires live-set reconstruction, which is impossible from the printed CDF summary alone"
+    },
+    "survival_rate_after_gc": {
+      "status": "unavailable",
+      "reason": "requires tracking objects across collection events, which is not emitted"
+    },
+    "object_lifetime_distribution": {
+      "status": "unavailable",
+      "reason": "requires alloc and collection timestamps per object, which are not emitted"
+    },
+    "mean_object_lifetime": {
+      "status": "unavailable",
+      "reason": "requires alloc and collection timestamps per object, which are not emitted"
+    },
+    "median_object_lifetime": {
+      "status": "unavailable",
+      "reason": "requires alloc and collection timestamps per object, which are not emitted"
+    },
+    "short_lived_vs_long_lived_ratio": {
+      "status": "unavailable",
+      "reason": "requires object lifetime tracking, which is not emitted"
+    },
+    "top_allocating_functions_by_bytes": {
+      "status": "unavailable",
+      "reason": "callstacks are disabled with callstack_size:0"
+    },
+    "top_allocating_functions_by_count": {
+      "status": "unavailable",
+      "reason": "callstacks are disabled with callstack_size:0"
+    },
+    "allocation_hotspot_concentration": {
+      "status": "unavailable",
+      "reason": "callstacks are disabled with callstack_size:0"
+    },
+    "allocation_call_depth_distribution": {
+      "status": "unavailable",
+      "reason": "callstacks are disabled with callstack_size:0"
+    },
+    "number_of_active_domains": {
+      "status": "unavailable",
+      "reason": "domain-level attribution is not printed by the wrappers"
+    },
+    "per_domain_allocation_share": {
+      "status": "unavailable",
+      "reason": "domain-level attribution is not printed by the wrappers"
+    },
+    "per_domain_allocated_bytes": {
+      "status": "unavailable",
+      "reason": "domain-level attribution is not printed by the wrappers"
+    },
+    "per_domain_allocated_objects": {
+      "status": "unavailable",
+      "reason": "domain-level attribution is not printed by the wrappers"
+    }
+  }
+}

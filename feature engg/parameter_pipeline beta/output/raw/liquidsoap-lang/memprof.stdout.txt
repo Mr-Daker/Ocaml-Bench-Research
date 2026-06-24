@@ -1,0 +1,13 @@
+memtrace_object_cdf (sampled major allocations):
+  max_bytes=8 percent=7.725459
+  max_bytes=16 percent=40.904748
+  max_bytes=32 percent=72.572990
+  max_bytes=64 percent=76.336463
+  max_bytes=128 percent=76.630010
+  max_bytes=256 percent=76.919666
+  max_bytes=512 percent=76.968566
+  max_bytes=1024 percent=77.003714
+  max_bytes=2048 percent=77.008154
+  max_bytes=4096 percent=89.908484
+  max_bytes=8192 percent=89.908484
+  max_bytes=16384 percent=100.000000
